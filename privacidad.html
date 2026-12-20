@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidad · AVtv</title>
+  <meta name="description" content="Qué datos usa AVtv, dónde se guardan, qué permisos de Google pide la sincronización y cómo desvincularla y borrar los datos.">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header>
+    <a class="marca" href="./">AVtv</a>
+    <nav>
+      <a href="./">Inicio</a>
+      <a href="privacidad.html" aria-current="page">Privacidad</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Política de privacidad</h1>
+    <p class="nota">Última actualización: 20 de diciembre de 2026.</p>
+
+    <p class="entradilla">
+      En resumen: AVtv guarda tus datos en tu dispositivo. Si activas la sincronización, los guarda también
+      en una carpeta oculta de <strong>tu</strong> Google Drive. El desarrollador no tiene servidores, no recibe
+      tus datos y no usa publicidad ni analítica.
+    </p>
+
+    <p>
+      Esta política se aplica a la app AVtv para Android, Android TV, Fire TV y Mac. AVtv es un reproductor:
+      no incluye contenido, sino que reproduce la lista IPTV (Xtream Codes o M3U) que configuras con los datos
+      que te da tu proveedor.
+    </p>
+
+    <h2>1. Datos que se guardan en tu dispositivo</h2>
+    <ul>
+      <li><strong>Tus cuentas IPTV</strong>: dirección del servidor o de la lista, usuario, contraseña y el nombre que les pongas.</li>
+      <li><strong>Favoritos</strong>: los canales, películas y series que marques.</li>
+      <li><strong>Progreso e historial</strong>: dónde te quedaste en cada película o episodio, lo que has visto y lo que has abierto recientemente.</li>
+      <li><strong>Ajustes</strong> de la app y una copia del catálogo de tu proveedor, para que cargue más rápido.</li>
+    </ul>
+    <p>
+      Todo esto se queda en tu dispositivo. Solo sale de él en los casos que se describen a continuación.
+    </p>
+
+    <h2>2. Con quién se conecta la app</h2>
+    <h3>Tu proveedor IPTV</h3>
+    <p>
+      Para mostrar y reproducir tu lista, la app se conecta al servidor que has configurado y le envía tu
+      usuario y contraseña, como haría cualquier reproductor. Lo que tu proveedor haga con esos datos depende
+      de su propia política.
+    </p>
+    <h3>Resolución DNS cifrada (solo si la activas)</h3>
+    <p>
+      Si activas <strong>«Evitar bloqueo DNS»</strong>, la app pregunta la dirección de los servidores a un
+      servicio de DNS cifrado (Cloudflare <code>1.1.1.1</code> y, en Android, Google Public DNS como alternativa)
+      en lugar de al de tu operador. Esos servicios solo reciben los nombres de los servidores a los que se conecta la app.
+    </p>
+    <h3>Google (solo si activas la sincronización)</h3>
+    <p>Se explica en detalle en el apartado 3.</p>
+    <h3>Nada más</h3>
+    <p>
+      AVtv no tiene servidores propios. No incluye publicidad, analítica, informes automáticos de errores ni
+      seguimiento de ningún tipo, y no vende ni comparte datos con nadie.
+    </p>
+
+    <h2>3. Sincronización con Google (opcional)</h2>
+    <p>
+      La sincronización está desactivada hasta que tú la activas en <strong>Ajustes → Sincronización →
+      Vincular cuenta de Google</strong>. La app muestra un código que escribes en
+      <code>google.com/device</code>, y allí Google te pide permiso para lo siguiente:
+    </p>
+    <table>
+      <tr><th>Permiso</th><th>Para qué lo usa AVtv</th></tr>
+      <tr>
+        <td><code>drive.appdata</code><br>Ver, crear y borrar sus propios datos de configuración en tu Google Drive</td>
+        <td>
+          Guardar y leer un único fichero, <code>avtv-sync.json</code>, en la <strong>carpeta de datos de la
+          app</strong> de tu Drive. Esa carpeta está oculta: no aparece entre tus archivos y solo AVtv puede
+          acceder a ella. Con este permiso AVtv <strong>no puede ver ni modificar ningún otro archivo</strong>
+          de tu Drive.
+        </td>
+      </tr>
+      <tr>
+        <td><code>email</code> y <code>openid</code><br>Tu dirección de correo y tu identidad en Google</td>
+        <td>Mostrar en Ajustes con qué cuenta has vinculado el dispositivo («Vinculado con …»). No se usan para nada más.</td>
+      </tr>
+    </table>
+
+    <h3>Qué contiene el fichero de sincronización</h3>
+    <ul>
+      <li>
+        Para cada cuenta IPTV, un identificador formado por la <strong>dirección del servidor y el nombre de
+        usuario</strong>, que sirve para saber qué datos corresponden a qué cuenta en cada dispositivo, y el
+        nombre que le hayas puesto. <strong>La contraseña no se guarda nunca en el fichero.</strong>
+      </li>
+      <li>Tus favoritos: tipo, identificador del contenido en tu proveedor, título, imagen y categoría, y la fecha en que los añadiste.</li>
+      <li>Tu progreso: qué película, episodio o canal, su título e imagen, el punto en que te quedaste, la duración y la fecha.</li>
+      <li>Cuántos episodios tiene cada serie que has abierto, para saber si la has visto entera.</li>
+      <li>Lo que has quitado de favoritos o del historial en los últimos 90 días, para que otro dispositivo no lo vuelva a añadir.</li>
+      <li>La fecha de la última actualización y la versión de la app que la hizo.</li>
+    </ul>
+
+    <h3>Dónde están esos datos y quién puede verlos</h3>
+    <p>
+      El fichero está en <strong>tu</strong> Google Drive, ocupa una cantidad mínima de tu espacio y lo
+      gestiona Google según su <a href="https://policies.google.com/privacy?hl=es">política de privacidad</a>.
+      Los datos viajan directamente entre tus dispositivos y Google, siempre cifrados (HTTPS). <strong>El
+      desarrollador de AVtv no tiene acceso a ellos.</strong>
+    </p>
+    <p>
+      En cada dispositivo vinculado se guarda el permiso de acceso que da Google (un «token») y tu dirección de
+      correo. El token se guarda cifrado cuando el sistema lo permite: con el Keystore de Android (Android 6 o
+      superior) y en el Llavero de macOS.
+    </p>
+
+    <h3>Uso limitado de los datos de Google</h3>
+    <p>
+      El uso y la transferencia a cualquier otra aplicación de la información recibida de las API de Google
+      se ajustan a la
+      <a href="https://developers.google.com/terms/api-services-user-data-policy?hl=es">Política de Datos del
+      Usuario de los Servicios de las API de Google</a>, incluidos los requisitos de uso limitado. Los datos
+      solo se usan para sincronizar tus favoritos y tu progreso entre tus dispositivos. No se usan para
+      publicidad, no se venden y no se transfieren a terceros.
+    </p>
+
+    <h2>4. Cómo desvincular y borrar tus datos</h2>
+    <h3>Desde la app</h3>
+    <p>En <strong>Ajustes → Sincronización → Desvincular</strong> puedes elegir:</p>
+    <ul>
+      <li><strong>Desvincular</strong>: el dispositivo deja de sincronizar y se retira su permiso de Google. El fichero se queda en tu Drive para tus otros dispositivos.</li>
+      <li><strong>Desvincular y borrar mis datos de Drive</strong>: además, se borra el fichero de tu Drive.</li>
+    </ul>
+    <p>En ambos casos, lo que ya tienes en ese dispositivo no se borra.</p>
+
+    <h3>Desde tu cuenta de Google</h3>
+    <ul>
+      <li>
+        <strong>Retirar el acceso</strong>: en
+        <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a> (o
+        «Aplicaciones y servicios de terceros»), elige AVtv y quita el acceso. Todos tus dispositivos dejarán
+        de sincronizar.
+      </li>
+      <li>
+        <strong>Borrar el fichero</strong>: en Google Drive en el navegador, abre <strong>Configuración →
+        Gestionar aplicaciones</strong>, busca AVtv y en <strong>Opciones</strong> elige
+        <strong>Eliminar datos ocultos de la aplicación</strong>.
+      </li>
+    </ul>
+
+    <h3>Los datos de tu dispositivo</h3>
+    <p>
+      Si borras una cuenta IPTV en la app, se borran también sus favoritos y su progreso en ese dispositivo.
+      Si desinstalas AVtv, se borra todo lo que guardaba en él.
+    </p>
+
+    <h2>5. Cuánto tiempo se conservan</h2>
+    <p>
+      Los datos se conservan mientras uses la app o hasta que los borres como se explica arriba. El registro de
+      lo que has quitado de favoritos o del historial se borra solo a los 90 días.
+    </p>
+
+    <h2>6. Menores</h2>
+    <p>
+      AVtv no está dirigida a menores de 14 años, y la sincronización con Google requiere una cuenta de Google
+      propia.
+    </p>
+
+    <h2>7. Tus derechos</h2>
+    <p>
+      Como el desarrollador no guarda ni recibe tus datos, puedes consultarlos, corregirlos o borrarlos
+      directamente en la app y en tu cuenta de Google, como se explica arriba. Si tienes cualquier duda sobre tu
+      privacidad o sobre esta política, escribe a <a href="mailto:lord.rag@gmail.com">lord.rag@gmail.com</a>.
+    </p>
+
+    <h2>8. Cambios en esta política</h2>
+    <p>
+      Si la app empieza a tratar datos de otra forma, esta página se actualizará antes y cambiará la fecha de
+      arriba. Si el cambio afecta a la sincronización con Google, la app te volverá a pedir permiso cuando haga falta.
+    </p>
+  </main>
+
+  <footer>
+    AVtv · <a href="./">Inicio</a>
+  </footer>
+</body>
+</html>
