@@ -22,8 +22,8 @@
 
     <p class="entradilla">
       En resumen: AVtv guarda tus datos en tu dispositivo. Si activas la sincronización, los guarda también
-      en una carpeta oculta de <strong>tu</strong> Google Drive. El desarrollador no tiene servidores, no recibe
-      tus datos y no usa publicidad ni analítica.
+      en un fichero de la carpeta «AVtv» de <strong>tu</strong> Google Drive. El desarrollador no tiene
+      servidores, no recibe tus datos y no usa publicidad ni analítica.
     </p>
 
     <p>
@@ -73,12 +73,11 @@
     <table>
       <tr><th>Permiso</th><th>Para qué lo usa AVtv</th></tr>
       <tr>
-        <td><code>drive.appdata</code><br>Ver, crear y borrar sus propios datos de configuración en tu Google Drive</td>
+        <td><code>drive.file</code><br>Ver, editar, crear y borrar solo los archivos específicos de Google Drive que usas con esta app</td>
         <td>
-          Guardar y leer un único fichero, <code>avtv-sync.json</code>, en la <strong>carpeta de datos de la
-          app</strong> de tu Drive. Esa carpeta está oculta: no aparece entre tus archivos y solo AVtv puede
-          acceder a ella. Con este permiso AVtv <strong>no puede ver ni modificar ningún otro archivo</strong>
-          de tu Drive.
+          Crear una carpeta <strong>«AVtv»</strong> en tu Drive y guardar y leer en ella un único fichero,
+          <code>avtv-sync.json</code>. Con este permiso AVtv <strong>solo puede ver los archivos y carpetas que
+          ha creado ella misma</strong>: no puede ver, abrir ni modificar ningún otro archivo de tu Drive.
         </td>
       </tr>
       <tr>
@@ -103,8 +102,8 @@
 
     <h3>Dónde están esos datos y quién puede verlos</h3>
     <p>
-      El fichero está en <strong>tu</strong> Google Drive, ocupa una cantidad mínima de tu espacio y lo
-      gestiona Google según su <a href="https://policies.google.com/privacy?hl=es">política de privacidad</a>.
+      El fichero está en la carpeta «AVtv» de <strong>tu</strong> Google Drive, donde puedes verlo. Ocupa una
+      cantidad mínima de tu espacio y lo gestiona Google según su <a href="https://policies.google.com/privacy?hl=es">política de privacidad</a>.
       Los datos viajan directamente entre tus dispositivos y Google, siempre cifrados (HTTPS). <strong>El
       desarrollador de AVtv no tiene acceso a ellos.</strong>
     </p>
@@ -142,9 +141,9 @@
         de sincronizar.
       </li>
       <li>
-        <strong>Borrar el fichero</strong>: en Google Drive en el navegador, abre <strong>Configuración →
-        Gestionar aplicaciones</strong>, busca AVtv y en <strong>Opciones</strong> elige
-        <strong>Eliminar datos ocultos de la aplicación</strong>.
+        <strong>Borrar el fichero</strong>: en Google Drive, borra la carpeta <strong>«AVtv»</strong> (o el
+        fichero <code>avtv-sync.json</code>) y vacía la papelera. Si algún dispositivo sigue vinculado, la
+        volverá a crear en su siguiente sincronización: desvincúlalo antes.
       </li>
     </ul>
 
